@@ -52,7 +52,7 @@
     <docker-java.version>3.5.3</docker-java.version>
     <gpdb.version>3.0.0</gpdb.version>
     <druid.version>1.2.22</druid.version>
-    <postgresql.version>42.4.1</postgresql.version>
+    <postgresql.version>42.7.9</postgresql.version>
     <commons-collections.version>3.2.1</commons-collections.version>
     <commons-io.version>2.18.0</commons-io.version>
     <commonmark.version>0.17.0</commonmark.version>
