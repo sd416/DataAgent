@@ -27,3 +27,9 @@ updates:
       day: "monday"
       time: "03:00"
       timezone: "US/Eastern"
+      
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      # Check for updates to GitHub Actions every week
+      interval: "weekly"
