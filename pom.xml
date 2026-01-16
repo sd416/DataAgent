@@ -49,7 +49,7 @@
     <maven-compiler-plugin.version>3.11.0</maven-compiler-plugin.version>
     <!--        spotless version-->
     <spotless-maven-plugin.version>3.1.0</spotless-maven-plugin.version>
-    <docker-java.version>3.5.3</docker-java.version>
+    <docker-java.version>3.7.0</docker-java.version>
     <gpdb.version>3.0.0</gpdb.version>
     <druid.version>1.2.22</druid.version>
     <postgresql.version>42.4.1</postgresql.version>
